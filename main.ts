@@ -13,3 +13,4 @@ if (!withinCaps) throw new Error(`Outside the brief's caps: ${text}`);
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text);
+console.log(`${text} (${Buffer.byteLength(text)} bytes)`);

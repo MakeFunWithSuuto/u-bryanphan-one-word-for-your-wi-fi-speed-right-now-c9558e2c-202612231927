@@ -6,7 +6,7 @@
 
 An entry for a [make.fun](https://make.fun) comedy bounty: one word for the Wi-Fi speed right now, then a note of eight words or fewer.
 
-`main.ts` holds the word and the note, stops if either breaks the brief's caps (one word; a note of at most 8 words and 100 characters; 180 characters in all), and writes them as one line to `/output/entry.txt`. It needs Node 22.18 or later and no packages.
+`main.ts` holds the word and the note, stops if either breaks the brief's caps (one word; a note of at most 8 words and 100 characters; 180 characters in all), and writes them as one line to `/output/entry.txt`. It also prints the line and its size, which breaks ties. It needs Node 22.18 or later and no packages.
 
 ```sh
 node main.ts
